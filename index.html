@@ -1,1 +1,95 @@
-<h1>Hello World</h1>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yundi Zhang — AI Researcher</title>
+<meta name="description" content="Yundi Zhang is a PhD researcher at the Technical University of Munich working on multimodal foundation models, medical imaging and AI for scientific discovery.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="assets/yz.svg" type="image/svg+xml">
+<link rel="preload" href="assets/DMSans_400Regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;height:0;width:0" aria-hidden="true">
+<symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.4"/><path d="m3 6 9 7 9-7"/></symbol>
+<symbol id="git" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .55A11.7 11.7 0 0 0 8.3 23.3c.6.11.81-.26.81-.57v-2.2c-3.3.7-4-1.4-4-1.4-.52-1.35-1.3-1.7-1.3-1.7-1.06-.72.07-.7.07-.7 1.18.08 1.8 1.22 1.8 1.22 1.04 1.79 2.72 1.27 3.4.97.1-.75.4-1.26.75-1.55-2.63-.3-5.4-1.32-5.4-5.85 0-1.3.47-2.35 1.22-3.18-.12-.3-.53-1.5.12-3.13 0 0 1-.32 3.25 1.21 1.9-.53 4.19-.53 6.06 0 2.25-1.53 3.25-1.21 3.25-1.21.65 1.63.24 2.83.12 3.13.76.83 1.22 1.88 1.22 3.18 0 4.54-2.78 5.55-5.42 5.84.43.37.8 1.08.8 2.19v3.16c0 .31.22.69.82.57A11.7 11.7 0 0 0 12 .55Z"/></symbol>
+<symbol id="in" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3 1h18q2 0 2 2v18q0 2-2 2H3q-2 0-2-2V3q0-2 2-2Zm1.4 8.2h3.2v10.6H4.4ZM6 4a1.87 1.87 0 1 0 .01 3.74A1.87 1.87 0 0 0 6 4Zm4 5.2h3.1v1.45h.06C13.6 9.82 14.65 9 16.3 9c3.31 0 3.93 2.1 3.93 4.93v5.87h-3.25v-5.22c0-1.25-.03-2.86-1.79-2.86-1.79 0-2.06 1.36-2.06 2.78v5.3H10Z"/></symbol>
+<symbol id="doc" viewBox="0 0 24 24"><path d="M5 2.5h9L19 8v13.5H5zM14 3v5h5M8.5 12h7m-7 4h5"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+<symbol id="menu" viewBox="0 0 24 24"><path d="M2 7h20M2 16h20"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 5V4q0-1-2-1H5Q3 3 3 5v9q0 2 2 2"/></symbol>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+<a class="mark" href="#about" aria-label="Yundi Zhang, home">YZ<span>.</span></a>
+<nav aria-label="Main navigation" id="nav"><a href="#about" aria-current="location">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+<a href="Yundi_Zhang_CV.pdf" class="cv" download><svg><use href="#doc"/></svg>Download CV</a>
+<button type="button" class="menu" aria-expanded="false" aria-label="Open navigation" aria-controls="nav"><svg><use href="#menu"/></svg></button>
+</div></header>
+<main id="main">
+<section id="about" class="hero wrap" aria-labelledby="name">
+<div class="intro">
+<div class="eyebrow"><i></i> AI Researcher</div>
+<h1 id="name">Yundi Zhang</h1>
+<p>I’m a PhD researcher at the <a href="https://aim-lab.io/author/yundi-zhang/">Technical University of Munich</a> and a visiting research scientist at <strong>Harvard Medical School</strong> and <strong>Boston Children’s Hospital</strong>.</p>
+<p>I build foundation models for medical imaging and AI agents that test whether published findings hold up in new data.</p>
+<div class="social">
+<a href="mailto:yundi.zhang@outlook.com"><svg><use href="#mail"/></svg>Email</a>
+<a href="https://github.com/Yundi-Zhang"><svg><use href="#git"/></svg>GitHub</a>
+<a href="https://www.linkedin.com/in/yundi--zhang/"><svg><use href="#in"/></svg>LinkedIn</a>
+<a href="https://orcid.org/0009-0008-7725-6369"><span class="orcid" aria-hidden="true">iD</span>ORCID</a>
+</div>
+</div>
+<div class="heroart"><img src="assets/heart.webp" alt="Illustration of a human heart formed from blue points dispersing into space" width="1402" height="1122" fetchpriority="high"></div>
+</section>
+<section id="research" class="section wrap">
+<h2>Selected research</h2>
+<div class="projects">
+<article>
+<div class="art scan">
+<video id="cine" loop muted playsinline preload="none" poster="assets/cine.png" aria-label="Illustrative four-chamber cardiac MRI cine by Doregan, independent of this project"><source src="assets/cine.mp4" type="video/mp4"></video>
+<button class="play" aria-label="Play example cardiac MRI" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M6 3L21 12 6 21Z"/></svg></button></div>
+<h3><button class="project" data-topic="vita">ViTa<svg><use href="#plus"/></svg></button></h3>
+<p>Learning a shared representation of the moving heart from 4D MRI and patient records.</p>
+</article>
+<article>
+<div class="art spectrum" role="img" aria-label="Conceptual illustration of MRI frequency patterns"></div>
+<h3><button class="project" data-topic="kmtr">k-MTR<svg><use href="#plus"/></svg></button></h3>
+<p>Predicting cardiac function and disease from sparse MRI measurements, before image reconstruction.</p>
+</article>
+<article>
+<div class="art network" role="img" aria-label="Illustration of a network of interconnected research findings"></div>
+<h3><button class="project" data-topic="agents">AI for reproducibility<svg><use href="#plus"/></svg></button></h3>
+<p>Using AI agents to rerun published analyses on updated electronic health records.</p>
+</article>
+</div>
+<div class="credit">Illustrative cardiac MRI by <a href="https://commons.wikimedia.org/wiki/File:4CH_cine_infarct.gif">Doregan</a> on Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Converted to video. Independent of the study data.</div>
+</section>
+<section class="section wrap" id="publications">
+<div class="pubhead"><h2>Publications</h2>
+<div class="filters" role="group" aria-label="Filter publications"><button data-filter="all" aria-pressed="true">All</button><button data-filter="first" aria-pressed="false">First author</button><button data-filter="co" aria-pressed="false">Co-author</button></div></div>
+<div id="papers" aria-live="polite"></div>
+</section>
+<section class="section wrap" id="experience">
+<h2>Experience &amp; education</h2>
+<div class="career">
+<div><time>Nov 2026 – Jan 2027</time><div><h3>Visiting Research Scientist</h3><h4>Harvard Medical School &amp; Boston Children’s Hospital</h4><p>I work with clinicians and machine learning researchers to adapt adult brain MRI models to children at different stages of development. I fine-tune DINOv3 on small pediatric datasets and use Qwen3-32B to prepare clinical reports for analysis.</p></div></div>
+<div><time>Oct 2022 – Present</time><div><h3>PhD Researcher in Computer Science</h3><h4>Technical University of Munich</h4><p>Under the supervision of Prof. Daniel Rueckert, FRS, I study how foundation models represent high-dimensional data. My work also covers dynamic benchmarks and automated red-teaming for large language models.</p><p>I supervise master’s theses and teach graduate machine learning practicals. I expect to complete my PhD in 2027.</p></div></div>
+<div><time>Nov 2020 – Aug 2021</time><div><h3>Data Scientist</h3><h4>iteratec GmbH, Munich</h4><p>As a working student, I automated data preparation in Python and PostgreSQL and built a client reporting system in Sisense.</p></div></div>
+<div><time>2019 – 2022</time><div><h3>MSc in Electrical Engineering and Information Technology</h3><h4>Technical University of Munich</h4><p>Distinction · Automation and robotics</p></div></div>
+<div><time>2014 – 2018</time><div><h3>BSc in Measuring and Control Technology and Instruments</h3><h4>Tianjin University</h4><p>Valedictorian · Ranked first in a class of 140</p></div></div>
+</div>
+</section>
+<section class="wrap section contact" id="contact">
+<img width="132" height="132" src="assets/yundi.jpg" loading="lazy" alt="Yundi Zhang">
+<div><h2>Get in touch</h2>
+<p>I’d love to hear about research opportunities and collaborations in computer vision, multimodal learning, and AI for science.</p>
+<div class="email"><a href="mailto:yundi.zhang@outlook.com">yundi.zhang@outlook.com</a><button aria-label="Copy email address" title="Copy email address" id="copyemail"><svg><use href="#copy"/></svg></button><span role="status"></span></div></div>
+</section>
+</main>
+<footer class="wrap"><span>© 2026 Yundi Zhang</span><button data-topic="credits">Image credits</button><a href="#about">Back to top</a></footer>
+<dialog id="detail" aria-labelledby="detailtitle"><form method="dialog"><button aria-label="Close details"><svg><use href="#close"/></svg></button></form><div id="story"></div></dialog>
+</body></html>
