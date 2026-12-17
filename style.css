@@ -29,7 +29,7 @@ nav [aria-current]:after{content:"";position:absolute;bottom:3px;left:0;width:10
 .eyebrow i{width:32px;height:2px;background:currentColor}
 h1{font-size:clamp(5rem,7.6vw,6.9rem);letter-spacing:-.062em;line-height:1.04;margin:14px 0 24px -4px}
 .intro p{font-size:clamp(1.1rem,1.43vw,1.28rem);line-height:1.61;max-width:545px;letter-spacing:-.019em;text-wrap:pretty}
-.intro p+p{margin-top:15px}.intro p a{color:#1b365b;font-weight:700}.intro p a:hover,.career h4 a:hover{color:var(--blue);text-decoration:underline;text-underline-offset:.18em}
+.intro p+p{margin-top:15px}.intro p a{color:#1b365b;font-weight:700}.career p a{color:#1b365b;font-weight:700}.intro p a:hover,.career h4 a:hover,.career p a:hover{color:var(--blue);text-decoration:underline;text-underline-offset:.18em}
 .social{gap:clamp(18px,2.25vw,32px);margin-top:31px;flex-wrap:wrap}
 .social a{gap:8px;font-size:.97rem;font-weight:700;letter-spacing:-.018em}
 .orcid{font-size:.74rem;width:19px;height:19px;line-height:19px;color:#fff;text-align:center;padding-right:1px;background:var(--ink);border-radius:50%}.social a:hover .orcid{background:var(--blue)}
