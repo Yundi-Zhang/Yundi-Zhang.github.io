@@ -3,20 +3,20 @@ const all = selector => [...document.querySelectorAll(selector)];
 const git = 'https://github.com/Yundi-Zhang/';
 const doi = 'https://doi.org/';
 const publications = [
-  [2026, 'No Image, No Problem: End-to-End Multi-Task Cardiac Analysis from Undersampled k-Space', 'MICCAI STACOM Workshop', 'first', 'https://papers.miccai.org/miccai-2026-sat/STACOM_004.html', 'k-MTR'],
-  [2026, 'KIMRA: K-space–Image Multimodal Representation Alignment for Comprehensive Cardiac Analysis', 'ISMRM abstract', 'first', 'https://echo.ismrm.org/abstracts/view/ea295991-7364-4328-9c39-86daa538822d'],
+  [2026, 'No Image, No Problem: End-to-End Multi-Task Cardiac Analysis from Undersampled k-Space', 'MICCAI STACOM Workshop', 'first', 'https://papers.miccai.org/miccai-2026-sat/STACOM_004.html', 'k-MTR', 'Oral presentation'],
+  [2026, 'KIMRA: K-space–Image Multimodal Representation Alignment for Comprehensive Cardiac Analysis', 'ISMRM abstract', 'first', 'https://echo.ismrm.org/abstracts/view/ea295991-7364-4328-9c39-86daa538822d', null, 'Oral presentation'],
   [2026, 'Addressing Benchmarking Gaps in Large Language Models for Health and Medicine with Dynamic Red-Teaming', 'Nature Health', 'co', doi+'10.1038/s44360-026-00152-8'],
   [2026, 'Opportunistic Cardiac Health Assessment: Estimating Phenotypes from Localizer MRI Through Multi-modal Representations', 'MICCAI', 'co', doi+'10.1007/978-3-032-38260-3_38'],
   [2026, 'What Makes a Good Medical Image Tokenizer? Rethinking Reconstruction and Generation in Medical Image Tokenization', 'WACV', 'co', 'https://arxiv.org/abs/2609.24691'],
   [2025, 'Towards Cardiac MRI Foundation Models: Comprehensive Visual-Tabular Representations for Whole-Heart Assessment and Beyond', 'Medical Image Analysis', 'first', doi+'10.1016/j.media.2025.103756','ViTa','Best Paper Award nominee, MICCAI special issue'],
-  [2025, 'Unsupervised Whole-Heart Function Assessment', 'ISMRM abstract', 'first', 'https://arxiv.org/abs/2511.05587'],
+  [2025, 'Unsupervised Whole-Heart Function Assessment', 'ISMRM abstract', 'first', 'https://arxiv.org/abs/2511.05587', null, 'Oral presentation'],
   [2025, 'Whole-Body Representation Learning for Competing Preclinical Disease Risk Assessment', 'MICCAI Workshop on Applications of Medical Artificial Intelligence', 'co', doi+'10.1007/978-3-032-09569-5_19'],
   [2025, 'AI-Driven Preclinical Disease Risk Assessment Using Imaging in UK Biobank', 'npj Digital Medicine', 'co', doi+'10.1038/s41746-025-01771-3'],
   [2025, 'Reconstruct or Generate: Exploring the Spectrum of Generative Modeling for Cardiac MRI', 'MICCAI Workshop on Deep Generative Models', 'co',doi+'10.1007/978-3-032-05472-2_26'],
   [2025, 'Does DINOv3 Set a New Medical Vision Standard?', 'arXiv preprint', 'co', 'https://arxiv.org/abs/2509.06467'],
   [2024, 'Whole Heart 3D+T Representation Learning Through Sparse 2D Cardiac MR Images', 'MICCAI', 'first', 'https://papers.miccai.org/miccai-2024/847-Paper1466.html','WholeHeartRL','Oral presentation · Shortlisted for the Best Paper and Young Scientist Award'],
   [2024, 'Direct Cardiac Segmentation from Undersampled k-Space Using Transformers', 'IEEE ISBI', 'first', doi+'10.1109/ISBI56570.2024.10635282','DiSK'],
-  [2024, 'Reconstruction-Free Segmentation from Undersampled k-Space Using Transformers', 'ISMRM abstract', 'first', 'https://arxiv.org/abs/2511.03762']
+  [2024, 'Reconstruction-Free Segmentation from Undersampled k-Space Using Transformers', 'ISMRM abstract', 'first', 'https://arxiv.org/abs/2511.03762', null, 'Oral presentation']
 ];
 function links(pub){
  const [,title,venue,,url,repo]=pub;
